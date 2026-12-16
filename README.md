@@ -15,8 +15,8 @@ Use it for price monitoring, assortment tracking, competitor analysis, product r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Fnac Product API](#fnac-product-api) | `/v2/fnac/product` | 2 | Read one Fnac product from its URL or product id. You get the price, brand, EAN, seller, and rating. |
-| [Fnac Search API](#fnac-search-api) | `/v2/fnac/search` | 2 | Search Fnac for a keyword or a SearchResult URL. Each card has the product id, name, price, seller, and stock. |
+| [Fnac Product API](#fnac-product-api) | `/v2/fnac/product` | 200 | Read one Fnac product from its URL or product id. You get the price, brand, EAN, seller, and rating. |
+| [Fnac Search API](#fnac-search-api) | `/v2/fnac/search` | 200 | Search Fnac for a keyword or a SearchResult URL. Each card has the product id, name, price, seller, and stock. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read one Fnac product from its URL or product id. You get the price, brand, EAN, seller, and rating.
 
-`GET | POST https://api.piloterr.com/v2/fnac/product` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/fnac/product` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -185,7 +185,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search Fnac for a keyword or a SearchResult URL. Each card has the product id, name, price, seller, and stock.
 
-`GET | POST https://api.piloterr.com/v2/fnac/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/fnac/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -376,7 +376,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/fnac/product` **2**, `/v2/fnac/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/fnac/product` **200**, `/v2/fnac/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Fnac API return?
 
