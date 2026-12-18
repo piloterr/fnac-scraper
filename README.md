@@ -8,15 +8,15 @@
 
 The **Piloterr Fnac Scraper API** lets you extract public data from Fnac as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
-- **Fnac Product API** — Read one Fnac product from its URL or product id.
-- **Fnac Search API** — Search Fnac for a keyword or a SearchResult URL.
+- **Fnac Product API** — Fnac product API: read one Fnac product page from its URL or product id, with price, brand, EAN, seller and rating.
+- **Fnac Search API** — Fnac search API: search fnac.com by keyword or search result URL, with product id, name, price, seller and stock for each result.
 
 Use it for price monitoring, assortment tracking, competitor analysis, product research or catalog enrichment.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Fnac Product API](#fnac-product-api) | `/v2/fnac/product` | 200 | Read one Fnac product from its URL or product id. You get the price, brand, EAN, seller, and rating. |
-| [Fnac Search API](#fnac-search-api) | `/v2/fnac/search` | 200 | Search Fnac for a keyword or a SearchResult URL. Each card has the product id, name, price, seller, and stock. |
+| [Fnac Product API](#fnac-product-api) | `/v2/fnac/product` | 200 | Fnac product API |
+| [Fnac Search API](#fnac-search-api) | `/v2/fnac/search` | 200 | Fnac search API |
 
 ## Table of contents
 
@@ -47,7 +47,7 @@ pip install requests        # Python
 
 ## Fnac Product API
 
-Read one Fnac product from its URL or product id. You get the price, brand, EAN, seller, and rating.
+Fnac product API: read one Fnac product page from its URL or product id, with price, brand, EAN, seller and rating.
 
 `GET | POST https://api.piloterr.com/v2/fnac/product` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -183,7 +183,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## Fnac Search API
 
-Search Fnac for a keyword or a SearchResult URL. Each card has the product id, name, price, seller, and stock.
+Fnac search API: search fnac.com by keyword or search result URL, with product id, name, price, seller and stock for each result.
 
 `GET | POST https://api.piloterr.com/v2/fnac/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
